@@ -1,2 +1,3 @@
 # Dephormer wiki
 ***
+[[Quick Reference]]
