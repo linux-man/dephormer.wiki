@@ -1,4 +1,4 @@
-## KEYBOARD:
+## Keyboard
 
 * SPACE - Switch Active Image
 
@@ -16,7 +16,7 @@
 
 * CONTROL + Mouse over Mark - Show Smooth Curve (Smooth Method)
 
-## MOUSE:
+## Mouse
 
 * Double Click - Create/Remove Mark
 
