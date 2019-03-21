@@ -1,4 +1,4 @@
-## Dephormer can read BMP, JPG, PNG and GIF formats.
+## Dephormer accept BMP, JPG, PNG and GIF formats.
 
 Render output can be
 * Video: MP4 or AVI
