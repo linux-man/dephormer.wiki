@@ -1,3 +1,9 @@
-# Dephormer wiki
+# Using Dephormer
+* [[Quick Reference]]
+* [[Input and Output]]
+* [[Renderer Options]]
+* [[Dependencies]]
 ***
-[[Quick Reference]]
+# The Math
+* [[The Renderer]]
+* [[Methods]]
