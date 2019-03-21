@@ -1,5 +1,5 @@
 * ## Java 8 Update 201
-May work with older versions, but most certainly not older than 1 year old.
+or any version >= 74.
 * ## [ffmpeg](https://ffmpeg.org/)
 For video export. You need to download and install ffmpeg on your system before you can use this library. Note that you might already have it installed! You can find out by typing ffmpeg or ffmpeg.exe in the terminal. If the program is not found:
 * GNU/Linux systems: use your package manager
