@@ -5,7 +5,7 @@ Render output can be
 * Image: JPG or PNG
 * Both
 
-## Default is MP4 and JPG.
+### Default is MP4 and JPG.
 
 Output format can be chosen by adding the desired extension to the filename at the Dialog Box. Video and image formats can be selected simultaneously (filename example: "file.avi.png").
 
