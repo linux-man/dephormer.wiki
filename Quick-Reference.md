@@ -1,5 +1,3 @@
-# Quick Reference
-
 ## KEYBOARD:
 
 * SPACE - Switch Active Image
