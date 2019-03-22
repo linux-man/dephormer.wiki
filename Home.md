@@ -1,7 +1,7 @@
 # Using Dephormer
 * [[Quick Reference]]
 * [[Input and Output]]
-* [[Renderer Options]]
+* [[Render Options]]
 * [[Dependencies]]
 ***
 # The Math
