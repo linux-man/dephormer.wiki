@@ -1,4 +1,4 @@
-### **Marks** are created and deleted with a double click and moved by dragging with the left mouse button.
+### Marks are created and deleted with a double click and moved by dragging with the left mouse button.
 They are basically vectors that connect the start and the end position of key points of the images and define the deformation.
 
 The final image deformation may or may not follow exactly the designed vectors depending of the used method and the effect the vectors have on each other. **SEGMENTS** and **CONSTANT** are the most secure methods. Others can give strange results.
