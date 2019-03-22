@@ -5,6 +5,6 @@
 * [[Dependencies]]
 ***
 # Rendering
-* [[Render Options]]
 * [[The Renderer]]
 * [[Methods]]
+* [[Render Options]]
