@@ -9,6 +9,6 @@ From top to bottom:
 * **CYCLES** - To reduce artifacts, several samples can be taken on each frame render. With 2 CYCLES, the original image is treated as if it was 2 times bigger (that means each pixel is calculated 2*2=4 times). A little expensive option.
 * **RENDER VIDEO/IMAGES** - Choose output.
 
-The number of frames/images rendered will be DURATION * FPS * STEPS.
+The number of frames/images rendered will be **DURATION * FPS * STEPS**.
 
-The number of frames/images saved will be DURATION * FPS.
+The number of frames/images saved will be **DURATION * FPS**.
