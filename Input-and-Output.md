@@ -9,4 +9,6 @@ Render output can be
 
 Output format can be chosen by adding the desired extension to the filename at the Dialog Box. Video and image formats can be selected simultaneously (filename example: "file.avi.png").
 
-A Morph structure can be saved on a JSON file with "mor" extension. This file stores Marks properties and Images position and size. No images and image references are saved. That means that images must be loaded first.
+Images are saved with sequential filenames "filename0000.ext".
+
+A Morph structure can be saved on a JSON file with "mor" extension. This file stores Marks properties, Images and Render Box position and size. No images and image references are saved. That means that images must be loaded first.
