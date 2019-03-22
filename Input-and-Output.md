@@ -13,4 +13,4 @@ Images are saved with sequential filenames "filename0000.ext".
 
 A Morph structure can be saved on a JSON file with "mor" extension. This file stores Marks properties, Images and Render Box position and size. No images and image references are saved. That means that images must be loaded first.
 
-You can't load a Morph without at least an image.
+You can't load a Morph without at least one image.
