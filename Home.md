@@ -1,10 +1,10 @@
 # Using Dephormer
 * [[Quick Reference]]
 * [[Input and Output]]
-* [[Render Options]]
 * [[Dependencies]]
 ***
-# The Math
+# Rendering
 * [[Marks]]
+* [[Render Options]]
 * [[The Renderer]]
 * [[Methods]]
