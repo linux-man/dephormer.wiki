@@ -1,4 +1,4 @@
-### The Render Options have impact on quality and render time.
+### Render Options have impact on quality and render time.
 
 From top to bottom:
 
