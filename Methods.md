@@ -26,9 +26,9 @@ Curves can be seen using **CONTROL** key.
 #### LINEAR
 Vector strength is distance-based, following a [line](https://en.wikipedia.org/wiki/Linearity) with maximum at distance 0 and 0 strength at **Range**.
 
-### When choosing **AUTO** options **Range** is calculated as 6 * Mark length (for **SMOOTH**) and 3 * Mark length (for **LINEAR**).
+#### When choosing **AUTO** options **Range** is calculated as 6 * Mark length (for **SMOOTH**) and 3 * Mark length (for **LINEAR**).
 
-### MANUAL options allow the user to define Marks Range.
+#### MANUAL options allow the user to define Marks Range.
 ***
 ### On every point-based method, 3 different ways can be used to calculate vector field:
 * **WEIGHT** - At every pixel, every Marks are [distance weighted](https://en.wikipedia.org/wiki/Inverse_distance_weighting).
