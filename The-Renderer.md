@@ -16,6 +16,6 @@ To prevent "Black Holes" (zones with no final pixels), each new frame is drawn o
 ***
 Render is threaded and can be cancelled at any time.
 
-A non-threaded and faster **Preview** with ten frames can be activated. Must be deactivated to continue editing.
+A non-threaded low-quality **Preview** with ten frames can be activated. Must be deactivated to continue editing.
 
 Render only occurs where the two images overlap. When you move or resize images, you can notice that **Render Box** resizes to avoid empty zones.
