@@ -9,7 +9,7 @@ A web of non-crossed, least-length segments are created between **Marks**.
 
 These segments are translated as [weighted](https://en.wikipedia.org/wiki/Inverse_distance_weighting) vectors  on the vector field.
 
-Next, all other vectors are calculated (inverse distance weighting) using left-right-top-bottom boundaries.
+Next, all other vectors are calculated (inverse distance weighting) using top-left-right-bottom boundaries.
 
 Since it's the slowest algorithm, preview has the worst quality.
 
