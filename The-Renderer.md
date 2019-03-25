@@ -1,7 +1,7 @@
 ### The first task of the renderer is to create a vector field 
 A vector for each pixel is calculated, based on the designed Marks.
 
-This is done independently on each image.
+This is done independently for each image.
 
 Different methods produce different vector fields.
 
